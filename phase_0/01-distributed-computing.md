@@ -1,0 +1,11 @@
+How can we approach Diceps? Before understanding what is Diceps we need to take a step back and think about Distributed computing. Imagine that you have a computer and tell it to do 1 million operations. The computer's CPU will do all the operations. Now let's say that we have 100 computers, now instead of having one coputer doing all the work, the calculations are divided between all the computers but until now there is no communication between the computers.
+
+But one question we could have is why don't we just build a big computer that can do all the work? The reason is that there are some limitations to that. The cost of building a supercomputer would be insane. The amount of power needed is also insane and we have of course all the physical limits that come with that.
+
+This is what distributed computing is all about , you have on specific problem that you can give to multiple independents computers that can communicate with each other. The scientific/professional concept I would associate with that is horizontal scaling which states that instead of making one machine stronger , you add more machines.
+
+In the definition above we have some set of keywords : First set -> One problem, in fact all of the computers are working on one distinct problem. Second set -> Multiple and Independents computers which means they are different machines with their own processor, storage, operating systems(sometimes). Last set -> Communicate , and yes all of those computers have to communicate or interact with each other through, wifi, ethernet, CAN bus etc..
+
+We talekd about communication and this is where things get interesting. Communication doesn't necessarily mean coordination. Imagine that you have 10 people building a bridge, each of them working on a different task. Some of them finish earlier than others, some don't do the work, some are taing a break etc... As we can see without coordination there is a complete chaos in the system.
+
+This is where Diceps come in the game, it asks a fascinating research question which is : instead of having 100 computers let's use 100 tiny microcontrollers. Can they cooperate? Can they behave like one computational system? If yes...How?
